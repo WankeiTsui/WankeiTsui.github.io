@@ -131,11 +131,12 @@ span.highlight {
 }
 
 /* Navigation Bar */
-nav {
-  position: absolute;
-  top: 20px;
-  right: 30px;
+.top-nav {
+  width: 900px;
+  margin: 0 auto;
   text-align: right;
+  padding: 15px 20px;
+  box-sizing: border-box;
 }
 
 nav a {
