@@ -133,14 +133,14 @@ span.highlight {
 /* Navigation Bar */
 .top-nav {
   width: 900px;
-  margin: 0 auto;
+  margin: 25px;
   text-align: right;
   padding: 15px 20px;
   box-sizing: border-box;
 }
 
 nav a {
-  margin-left: 25px;
+  margin-right: 25px;
   font-size: 16px;
   font-weight: 600;
 }
