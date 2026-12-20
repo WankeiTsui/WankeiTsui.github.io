@@ -129,3 +129,27 @@ name {
 span.highlight {
   background-color: #ffffd0;
 }
+
+/* Navigation Bar */
+.navbar {
+    width: 100%;
+    padding: 20px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-links a {
+    font-size: 16px;
+    color: #555555;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #f09228;
+}
