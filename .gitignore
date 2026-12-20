@@ -1,0 +1,22 @@
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build output
+dist/
+build/
