@@ -129,29 +129,3 @@ name {
 span.highlight {
   background-color: #ffffd0;
 }
-
-<!--
-/* Navigation Bar */
-.navbar {
-    width: 100%;
-    padding: 20px 0 35px 0;
-    border-bottom: none;
-}
-
-.nav-links {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 55px;
-}
-
-.nav-links a {
-    color: #1772d0;
-    text-decoration: none;
-    font-size: 15px;
-}
-
-.nav-links a:hover {
-    color: #f09228;
-}
--->
