@@ -91,27 +91,50 @@
 
   /* Photo Gallery */
 
-  .photo-gallery {
+.photo-gallery {
     width: 100%;
+    max-width: 820px;
     margin: 20px auto 40px auto;
     column-count: 4;
-    column-gap: 18px;
-  }
+    column-gap: 12px;
+    box-sizing: border-box;
+}
 
-  .photo-gallery-item {
+.photo-gallery-item {
     display: inline-block;
     width: 100%;
-    margin-bottom: 18px;
+    margin-bottom: 12px;
     break-inside: avoid;
-  }
+}
 
-  .photo-gallery-item img {
+.photo-gallery-item img {
     display: block;
     width: 100%;
+    max-width: 100%;
     height: auto;
-    border-radius: 15px;
+    border-radius: 10px;
     pointer-events: none;
-  }
+    box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+    .photo-gallery {
+        column-count: 3;
+    }
+}
+
+@media (max-width: 650px) {
+    .photo-gallery {
+        column-count: 2;
+        column-gap: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .photo-gallery {
+        column-count: 1;
+    }
+}
 
   /* Responsive Design */
 
